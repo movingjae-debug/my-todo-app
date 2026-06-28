@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이동재 포트폴리오</title>
+<style>
+  :root{ --font-family:'Pretendard','Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    --ink:#0D0E11; --gray:#40414B; --gray2:#666874; --line:#E7E8EB; --red:#FA0030; --bg:#F1F1F3; --bg-sub:#F7F7F8; }
+  *{box-sizing:border-box;}
+  html,body{margin:0;font-family:var(--font-family);background:var(--bg);-webkit-font-smoothing:antialiased;}
+  .deck{display:flex;flex-direction:column;align-items:center;gap:20px;padding:24px 16px;}
+  .frame{width:min(1180px,100%);overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.10);}
+  .scale{transform-origin:top left;}
+  .slide{width:1920px;height:1080px;overflow:hidden;}
+  .eyebrow{display:flex;align-items:center;gap:14px;}
+  .eyebrow .dot{width:14px;height:14px;background:var(--red);border-radius:3px;display:inline-block;}
+  .eyebrow .label{font-size:22px;font-weight:700;letter-spacing:0.22em;color:var(--red);}
+  .tag-pill{border:1px solid var(--ink);border-radius:999px;padding:14px 26px;font-size:22px;font-weight:700;color:var(--ink);}
+  .card{background:var(--bg-sub);border:1px solid var(--line);border-radius:16px;padding:26px 28px;}
+  .card .num{font-size:36px;font-weight:800;color:var(--red);margin:6px 0 4px;}
+  .card .label{font-size:19px;font-weight:700;color:var(--ink);}
+  .card .desc{font-size:16px;font-weight:500;color:var(--gray2);margin-top:6px;}
+  @media print{
+    html,body{background:#fff;}
+    .deck{gap:0;padding:0;}
+    .frame{width:1123px;box-shadow:none;height:632px!important;break-after:page;page-break-after:always;}
+    .scale{transform:scale(.5849)!important;}
+    @page{size:A4 landscape;margin:0;}
+  }
+</style>
+</head>
+<body>
+<div class="deck">
+
+  <!-- 01 표지 -->
+  <div class="frame"><div class="scale"><section class="slide" style="background:#FFFFFF;padding:96px 112px;display:flex;flex-direction:column">
+    <div class="eyebrow"><span class="dot"></span><span class="label">PORTFOLIO</span></div>
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+      <h1 style="font-size:104px;line-height:1.16;font-weight:800;color:var(--ink);margin:0;">생성형 AI로 콘텐츠 제작 효율을 극대화하는<br><span style="color:var(--red)">데이터 기반 마케터</span>, 이동재입니다</h1>
+    </div>
+    <div style="border-top:1px solid var(--line);padding-top:30px;display:flex;justify-content:space-between;color:var(--gray2);font-size:20px;font-weight:600;">
+      <span>© 2026 TEAMSPARTA. All rights reserved.</span>
+      <span>010-2906-2517  ·  movingjae@gmail.com</span>
+    </div>
+  </section></div></div>
+
+  <!-- 02 목차 -->
+  <div class="frame"><div class="scale"><section class="slide" style="padding:96px 112px;display:flex;flex-direction:column">
+    <div style="margin-bottom:14px"><span style="font-size:22px;font-weight:700;color:var(--red)">INDEX</span></div>
+    <h2 style="font-size:60px;font-weight:700;margin:0;color:var(--ink)">목차</h2>
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px;">
+      <div style="display:flex;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)"><span style="font-size:28px;font-weight:800;color:var(--red);width:90px">01</span><span style="font-size:32px;font-weight:700;color:var(--ink)">프로필</span></div>
+      <div style="display:flex;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)"><span style="font-size:28px;font-weight:800;color:var(--red);width:90px">02</span><span style="font-size:32px;font-weight:700;color:var(--ink)">핵심 역량</span></div>
+      <div style="display:flex;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)"><span style="font-size:28px;font-weight:800;color:var(--red);width:90px">03</span><span style="font-size:32px;font-weight:700;color:var(--ink)">프로젝트 01 — 신규 판매 채널 입점을 통한 매출 회복 <span style="font-size:20px;font-weight:600;color:var(--gray2)">(실무)</span></span></div>
+      <div style="display:flex;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)"><span style="font-size:28px;font-weight:800;color:var(--red);width:90px">04</span><span style="font-size:32px;font-weight:700;color:var(--ink)">프로젝트 02 — 글로벌 타겟 틱톡 인터랙티브 캠페인</span></div>
+      <div style="display:flex;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)"><span style="font-size:28px;font-weight:800;color:var(--red);width:90px">05</span><span style="font-size:32px;font-weight:700;color:var(--ink)">프로젝트 03 — 한국 홍보 유튜브 숏츠 콘텐츠 기획</span></div>
+      <div style="display:flex;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)"><span style="font-size:28px;font-weight:800;color:var(--red);width:90px">06</span><span style="font-size:32px;font-weight:700;color:var(--ink)">프로젝트 04 — 설 프로모션 광고 콘텐츠 제작</span></div>
+      <div style="display:flex;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)"><span style="font-size:28px;font-weight:800;color:var(--red);width:90px">07</span><span style="font-size:32px;font-weight:700;color:var(--ink)">프로젝트 05 — 인스타그램 캐러셀 콘텐츠 제작</span></div>
+      <div style="display:flex;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)"><span style="font-size:28px;font-weight:800;color:var(--red);width:90px">08</span><span style="font-size:32px;font-weight:700;color:var(--ink)">Thank you</span></div>
+    </div>
+  </section></div></div>
+
+  <!-- 03 프로필 -->
+  <div class="frame"><div class="scale"><section class="slide" style="padding:90px 112px;display:flex;flex-direction:column">
+    <div style="margin-bottom:10px"><span style="font-size:22px;font-weight:700;color:var(--red)">PROFILE</span></div>
+    <h2 style="font-size:54px;font-weight:700;margin:0 0 18px;color:var(--ink)">프로필</h2>
+    <div style="display:flex;align-items:center;gap:22px;font-size:24px;font-weight:600;color:var(--gray2);border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:34px;">
+      <span style="color:var(--ink);font-weight:800;font-size:30px;">이동재</span>
+      <span>마케터</span>
+      <span>·</span><span>서울 도봉구</span>
+      <span>·</span><span>010-2906-2517</span>
+      <span>·</span><span>movingjae@gmail.com</span>
+      <span>·</span><span>[포트폴리오/SNS 링크]</span>
+    </div>
+    <div style="flex:1;display:grid;grid-template-columns:1.15fr 1fr;gap:64px;min-height:0;">
+      <div>
+        <h3 style="font-size:26px;font-weight:800;color:var(--ink);margin:0 0 18px;">Experience &amp; Activity</h3>
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div>
+            <div style="font-size:21px;font-weight:700;color:var(--ink)">트래블레이블 | 투어 운영 매니저 <span style="font-size:16px;font-weight:600;color:var(--gray2)">· 2025.05~2025.10 (6개월)</span></div>
+            <div style="font-size:17px;font-weight:500;color:var(--gray2);margin-top:4px;">신규 판매 채널 입점을 통한 매출 회복, 투어 프로그램 운영 및 고객 관리</div>
+          </div>
+          <div>
+            <div style="font-size:21px;font-weight:700;color:var(--ink)">내일배움캠프 디지털 마케터 3기 수료 <span style="font-size:16px;font-weight:600;color:var(--gray2)">· 2025.12~2026.05 (1,200시간)</span></div>
+            <div style="font-size:17px;font-weight:500;color:var(--gray2);margin-top:4px;">유저 페르소나 기반 콘텐츠 기획, 생성형 AI 숏폼 제작, GA4/GTM 데이터 분석 및 퍼널 최적화</div>
+          </div>
+          <div>
+            <div style="font-size:21px;font-weight:700;color:var(--ink)">국가보훈부 공모사업 &lt;보훈외교단&gt; 활동 <span style="font-size:16px;font-weight:600;color:var(--gray2)">· 2023.03~2024.12 (1년 10개월)</span></div>
+            <div style="font-size:17px;font-weight:500;color:var(--gray2);margin-top:4px;">타겟 맞춤형 온·오프라인 혼합 부스 기획·운영, 스토리텔링 캡션 기획</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:26px;font-weight:800;color:var(--ink);margin:0 0 18px;">Education</h3>
+        <div style="font-size:19px;font-weight:700;color:var(--ink)">연세대학교 미래캠퍼스 국제관계학·경제학 졸업</div>
+        <div style="font-size:16px;font-weight:600;color:var(--gray2);margin-top:2px;">2018.03~2025.02</div>
+        <h3 style="font-size:26px;font-weight:800;color:var(--ink);margin:30px 0 14px;">Certification</h3>
+        <div style="font-size:19px;font-weight:700;color:var(--ink)">Google Analytics Individual Qualification (GAIQ)</div>
+        <div style="font-size:16px;font-weight:600;color:var(--gray2);margin-top:2px;">2026.05 · Google</div>
+        <h3 style="font-size:26px;font-weight:800;color:var(--ink);margin:30px 0 14px;">Skills &amp; Tools</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+          <div class="card" style="padding:14px 18px;"><div class="label" style="font-size:17px;">MS Office</div><div class="desc" style="font-size:14px;margin-top:2px;">PPT · Excel · Word</div></div>
+          <div class="card" style="padding:14px 18px;"><div class="label" style="font-size:17px;">Data Analysis</div><div class="desc" style="font-size:14px;margin-top:2px;">GA4 · GTM · TikTok Ads</div></div>
+          <div class="card" style="padding:14px 18px;border-color:#FFD7E0;background:#FFF7FC;"><div class="label" style="font-size:17px;color:var(--red);">AI Tools</div><div class="desc" style="font-size:14px;margin-top:2px;">Midjourney · Gemini · Claude · Flow</div></div>
+          <div class="card" style="padding:14px 18px;"><div class="label" style="font-size:17px;">Content Creation</div><div class="desc" style="font-size:14px;margin-top:2px;">Figma · CapCut</div></div>
+        </div>
+      </div>
+    </div>
+  </section></div></div>
+
+  <!-- 04 핵심 역량 -->
+  <div class="frame"><div class="scale"><section class="slide" style="padding:96px 112px;display:flex;flex-direction:column">
+    <div style="margin-bottom:10px"><span style="font-size:22px;font-weight:700;color:var(--red)">CAPABILITY</span></div>
+    <h2 style="font-size:54px;font-weight:700;margin:0 0 50px;color:var(--ink)">핵심 역량</h2>
+    <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:32px;">
+      <div class="card" style="display:flex;flex-direction:column;justify-content:center;padding:40px 44px;">
+        <div style="font-size:30px;font-weight:800;color:var(--ink);margin-bottom:14px;">데이터 기반 의사결정</div>
+        <div style="font-size:20px;font-weight:500;color:var(--gray2);line-height:1.5;">GA4·GTM 데이터와 A/B 테스트로 가설을 검증하고, 감이 아닌 숫자로 전략을 재설계합니다.</div>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;justify-content:center;padding:40px 44px;border-color:#FFD7E0;background:#FFF7FC;">
+        <div style="font-size:30px;font-weight:800;color:var(--red);margin-bottom:14px;">생성형 AI 콘텐츠 제작</div>
+        <div style="font-size:20px;font-weight:500;color:var(--gray2);line-height:1.5;">미드저니·캡컷·Gemini 등을 단독 활용해 디자이너 협업 없이 고품질 콘텐츠를 빠르게 제작합니다.</div>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;justify-content:center;padding:40px 44px;">
+        <div style="font-size:30px;font-weight:800;color:var(--ink);margin-bottom:14px;">퍼널 설계 및 최적화</div>
+        <div style="font-size:20px;font-weight:500;color:var(--gray2);line-height:1.5;">시청→참여→전환으로 이어지는 단계별 이탈 구간을 분석해 병목을 찾고 개선합니다.</div>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;justify-content:center;padding:40px 44px;">
+        <div style="font-size:30px;font-weight:800;color:var(--ink);margin-bottom:14px;">글로벌 타겟 전략</div>
+        <div style="font-size:20px;font-weight:500;color:var(--gray2);line-height:1.5;">데이터 기반 국가·연령 세분화와 다국어 확장으로 핵심 타겟의 시청 장벽을 낮춥니다.</div>
+      </div>
+    </div>
+  </section></div></div>
+
+  <!-- 05 프로젝트 01 : 신규 판매 채널 입점 (실무) -->
+  <div class="frame"><div class="scale"><section class="slide" style="background:#fff;padding:88px 104px;display:flex;flex-direction:column;">
+    <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;">
+      <span class="dot" style="background:var(--red);width:14px;height:14px;border-radius:3px;display:inline-block;"></span>
+      <span style="font-size:22px;font-weight:700;letter-spacing:0.18em;color:var(--red);">PROJECT 01 · 실무</span>
+      <span style="font-size:20px;font-weight:600;color:var(--gray2);">2025.05~2025.07 · 기여도 100%</span>
+    </div>
+    <h2 style="font-size:48px;font-weight:800;color:var(--ink);margin:0 0 16px;">신규 판매 채널 입점을 통한 매출 회복</h2>
+    <p style="font-size:23px;font-weight:600;color:var(--gray);margin:0 0 40px;border-left:4px solid var(--red);padding-left:18px;">자사몰 중심 판매 구조로 인한 매출 성장 병목 → 신규 판매 채널 확보와 채널 비중 재조정으로 돌파</p>
+    <div style="flex:1;display:grid;grid-template-columns:1fr 1.15fr;gap:64px;min-height:0;">
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">내가 한 일</h3>
+        <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:16px;font-size:20px;font-weight:500;color:var(--gray);">
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>경쟁사 채널 분석 기반 신규 플랫폼 입점 심사 대응</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>반복 CS 문의를 '세일즈 수요 확대'로 재정의해 잠재 수요 검증</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>판매 데이터 기반 유통 채널 비중 재조정 (자사몰7:플랫폼3 → 5:5)</li>
+        </ul>
+        <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap;">
+          <span class="tag-pill" style="font-size:18px;padding:10px 20px;">엑셀/스프레드시트</span>
+          <span class="tag-pill" style="font-size:18px;padding:10px 20px;">판매 데이터 분석</span>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">결과</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;">
+          <div class="card">
+            <div class="label">매출 성장 (입점 전후 1개월 비교)</div>
+            <div class="num">+66.5%</div>
+            <div class="desc">자사몰 매출 타격 없이 신규 고객 유입 확대</div>
+          </div>
+          <div class="card">
+            <div class="label">유통 채널 비중 재조정</div>
+            <div class="num" style="font-size:30px;">7:3 → 5:5</div>
+            <div class="desc">데이터 기반으로 운영 효율 극대화</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section></div></div>
+
+  <!-- 06 프로젝트 02 : 틱톡 캠페인 -->
+  <div class="frame"><div class="scale"><section class="slide" style="background:#fff;padding:88px 104px;display:flex;flex-direction:column;">
+    <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;">
+      <span class="dot" style="background:var(--red);width:14px;height:14px;border-radius:3px;display:inline-block;"></span>
+      <span style="font-size:22px;font-weight:700;letter-spacing:0.18em;color:var(--red);">PROJECT 02 · 팀 프로젝트</span>
+      <span style="font-size:20px;font-weight:600;color:var(--gray2);">2026.04~2026.05(약 3주) · 기여도 60% · 🏆우수상</span>
+    </div>
+    <h2 style="font-size:48px;font-weight:800;color:var(--ink);margin:0 0 16px;">글로벌 타겟 틱톡 인터랙티브 캠페인 기획 및 운영</h2>
+    <p style="font-size:23px;font-weight:600;color:var(--gray);margin:0 0 40px;border-left:4px solid var(--red);padding-left:18px;">단순 노출을 넘어 타겟의 능동적 행동을 이끌 인터랙티브 퍼널 부재 → '시청→참여→공유' 3단계 퍼널 설계로 해결</p>
+    <div style="flex:1;display:grid;grid-template-columns:1fr 1.15fr;gap:64px;min-height:0;">
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">내가 한 일</h3>
+        <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;font-size:19px;font-weight:500;color:var(--gray);">
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>영상·랜딩 소재 제작 (Gemini, Flow 활용)</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>지표 분석 및 A/B 테스트 (GA4, 틱톡 광고 관리자 활용)</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>95% 초기 이탈 병목 해결을 위해 자막 경량화 및 보상 노출 위치 조정</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>아랍어 번역 지원 등 다국어 랜딩 UX 개선</li>
+        </ul>
+        <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;">
+          <span class="tag-pill" style="font-size:17px;padding:9px 18px;">Gemini</span>
+          <span class="tag-pill" style="font-size:17px;padding:9px 18px;">Flow</span>
+          <span class="tag-pill" style="font-size:17px;padding:9px 18px;">GA4</span>
+          <span class="tag-pill" style="font-size:17px;padding:9px 18px;">TikTok Ads</span>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">결과</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;">
+          <div class="card">
+            <div class="label">영상 CTR (1차 대비)</div>
+            <div class="num">0.8%→11.8%</div>
+            <div class="desc">14배 폭발적인 클릭 효율 확보</div>
+          </div>
+          <div class="card">
+            <div class="label">영상 CPC</div>
+            <div class="num">₩86→₩11</div>
+            <div class="desc">87% 절감, 캠페인 비용 단가 개선</div>
+          </div>
+          <div class="card">
+            <div class="label">랜딩 CVR (퀴즈 완료율)</div>
+            <div class="num">1.21%→2.47%</div>
+            <div class="desc">2배 상승, UX 최적화 효과</div>
+          </div>
+          <div class="card">
+            <div class="label">유효 참여 모수</div>
+            <div class="num">34명→227명</div>
+            <div class="desc">6.6배 증가, 타겟 최적화 효과</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section></div></div>
+
+  <!-- 07 프로젝트 03 : 유튜브 숏츠 -->
+  <div class="frame"><div class="scale"><section class="slide" style="background:#fff;padding:88px 104px;display:flex;flex-direction:column;">
+    <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;">
+      <span class="dot" style="background:var(--red);width:14px;height:14px;border-radius:3px;display:inline-block;"></span>
+      <span style="font-size:22px;font-weight:700;letter-spacing:0.18em;color:var(--red);">PROJECT 03 · 팀 프로젝트</span>
+      <span style="font-size:20px;font-weight:600;color:var(--gray2);">2026.02~2026.03(약 2주) · 기여도 70%</span>
+    </div>
+    <h2 style="font-size:48px;font-weight:800;color:var(--ink);margin:0 0 16px;">한국 홍보 유튜브 숏츠 콘텐츠 기획</h2>
+    <p style="font-size:23px;font-weight:600;color:var(--gray);margin:0 0 40px;border-left:4px solid var(--red);padding-left:18px;">방한 외국인의 재방문율 정체와 서울 편중 → 부산 데이터 기반 컨셉형 콘텐츠로 재방문·지역 확장 유도</p>
+    <div style="flex:1;display:grid;grid-template-columns:1fr 1.15fr;gap:64px;min-height:0;">
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">내가 한 일</h3>
+        <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:16px;font-size:20px;font-weight:500;color:var(--gray);">
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>영상 소재 제작 (Midjourney 활용)</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>영상 편집 및 일본어 자막 추가 (CapCut 활용)</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>마스코트·보드게임 포맷을 결합한 비주얼 훅킹 설계</li>
+        </ul>
+        <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap;">
+          <span class="tag-pill" style="font-size:18px;padding:10px 20px;">Midjourney</span>
+          <span class="tag-pill" style="font-size:18px;padding:10px 20px;">CapCut</span>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">결과</h3>
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="card">
+            <div class="label">캠프 우수 프로젝트 선정</div>
+            <div class="num" style="font-size:28px;">공식 홍보 레퍼런스 채택</div>
+            <div class="desc">실제 캠프 공식 홍보 대표 레퍼런스로 채택됨</div>
+          </div>
+          <div class="card">
+            <div class="label">다국어 확장 전략</div>
+            <div class="num" style="font-size:28px;">자막만으로 시청 장벽 완화</div>
+            <div class="desc">영상 수정 없이 일본어 자막만 추가해 핵심 타겟 확장</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section></div></div>
+
+  <!-- 08 프로젝트 04 : 설 프로모션 -->
+  <div class="frame"><div class="scale"><section class="slide" style="background:#fff;padding:88px 104px;display:flex;flex-direction:column;">
+    <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;">
+      <span class="dot" style="background:var(--red);width:14px;height:14px;border-radius:3px;display:inline-block;"></span>
+      <span style="font-size:22px;font-weight:700;letter-spacing:0.18em;color:var(--red);">PROJECT 04 · 개인 프로젝트</span>
+      <span style="font-size:20px;font-weight:600;color:var(--gray2);">2026.02(약 3일) · 오설록 브랜드 가정 기획</span>
+    </div>
+    <h2 style="font-size:48px;font-weight:800;color:var(--ink);margin:0 0 16px;">설 프로모션 광고 콘텐츠 제작</h2>
+    <p style="font-size:23px;font-weight:600;color:var(--gray);margin:0 0 40px;border-left:4px solid var(--red);padding-left:18px;">할인 중심 메시지의 한계 → 브랜드 USP 기반 프리미엄 선물 포지셔닝으로 차별화</p>
+    <div style="flex:1;display:grid;grid-template-columns:1fr 1.15fr;gap:64px;min-height:0;">
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">내가 한 일</h3>
+        <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:16px;font-size:20px;font-weight:500;color:var(--gray);">
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>이미지 소재 제작 (Midjourney 활용)</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>이미지 편집 및 레이아웃 설계 (Figma 활용)</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>브랜드 키워드 재정립 및 카피·컬러·비주얼 가이드 구축</li>
+        </ul>
+        <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap;">
+          <span class="tag-pill" style="font-size:18px;padding:10px 20px;">Midjourney</span>
+          <span class="tag-pill" style="font-size:18px;padding:10px 20px;">Figma</span>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">결과</h3>
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="card">
+            <div class="label">브랜드 포지셔닝</div>
+            <div class="num" style="font-size:28px;">프리미엄 선물 포지셔닝 강화</div>
+            <div class="desc">브랜드 자산을 유지하며 가격 경쟁이 아닌 의미 중심 메시지로 차별화</div>
+          </div>
+          <div class="card">
+            <div class="label">채널 확장</div>
+            <div class="num" style="font-size:28px;">추가 제작 없이 채널 확장</div>
+            <div class="desc">동일 가이드를 카카오톡 배너에 그대로 적용</div>
+          </div>
+        </div>
+        <p style="font-size:15px;font-weight:500;color:var(--gray2);margin-top:18px;">※ 실제 업로드 없이 진행한 개인 기획 연습 프로젝트입니다.</p>
+      </div>
+    </div>
+  </section></div></div>
+
+  <!-- 09 프로젝트 05 : 인스타그램 캐러셀 -->
+  <div class="frame"><div class="scale"><section class="slide" style="background:#fff;padding:88px 104px;display:flex;flex-direction:column;">
+    <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;">
+      <span class="dot" style="background:var(--red);width:14px;height:14px;border-radius:3px;display:inline-block;"></span>
+      <span style="font-size:22px;font-weight:700;letter-spacing:0.18em;color:var(--red);">PROJECT 05 · 개인 프로젝트</span>
+      <span style="font-size:20px;font-weight:600;color:var(--gray2);">2026.02(약 4일) · 우지커피 브랜드 가정 기획</span>
+    </div>
+    <h2 style="font-size:48px;font-weight:800;color:var(--ink);margin:0 0 16px;">인스타그램 캐러셀 콘텐츠 제작</h2>
+    <p style="font-size:23px;font-weight:600;color:var(--gray);margin:0 0 40px;border-left:4px solid var(--red);padding-left:18px;">'저가 라떼는 품질도 낮을 것'이라는 인식 → 후기 기반 설득 구조로 신뢰 회복</p>
+    <div style="flex:1;display:grid;grid-template-columns:1fr 1.15fr;gap:64px;min-height:0;">
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">내가 한 일</h3>
+        <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:16px;font-size:20px;font-weight:500;color:var(--gray);">
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>이미지 소재 제작 (Midjourney 활용)</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>이미지 편집 (Figma 활용)</li>
+          <li style="display:flex;gap:10px;"><span style="color:var(--red);font-weight:700;">·</span>'선입견→후기→검증→방문' 구조의 후기형 캐러셀 설계</li>
+        </ul>
+        <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap;">
+          <span class="tag-pill" style="font-size:18px;padding:10px 20px;">Midjourney</span>
+          <span class="tag-pill" style="font-size:18px;padding:10px 20px;">Figma</span>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:24px;font-weight:800;color:var(--ink);margin:0 0 18px;">결과</h3>
+        <div class="card">
+          <div class="label">캠프 우수 프로젝트 선정</div>
+          <div class="num">TOP 6 / 100명</div>
+          <div class="desc">앞서 진행한 캠페인을 포함해 수강생 100명 중 TOP 6 우수 개인 프로젝트로 선정</div>
+        </div>
+      </div>
+    </div>
+  </section></div></div>
+
+  <!-- 10 Thank you -->
+  <div class="frame"><div class="scale"><section class="slide" style="background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+    <h2 style="font-size:104px;font-weight:800;color:var(--ink);margin:0;letter-spacing:0.02em;">THANK YOU</h2>
+    <p style="font-size:28px;font-weight:500;color:var(--gray);margin:26px 0 0;">감사합니다</p>
+    <p style="font-size:20px;font-weight:600;color:var(--gray2);margin:40px 0 0;">010-2906-2517  ·  movingjae@gmail.com</p>
+  </section></div></div>
+
+</div>
+<script>
+  function fit(){
+    document.querySelectorAll('.frame').forEach(function(frame){
+      var scale = frame.clientWidth / 1920;
+      frame.style.height = (1080 * scale) + 'px';
+      frame.querySelector('.scale').style.transform = 'scale(' + scale + ')';
+    });
+  }
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+  fit();
+</script>
+</body>
+</html>

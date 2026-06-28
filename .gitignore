@@ -1,0 +1,7 @@
+.env.local
+__pycache__/
+*.pyc
+*~$*
+.claude/settings.local.json
+zNex~$hareDay3_과제_feedback_정리본.csv
+zNex~$hare리뷰_분류결과.csv

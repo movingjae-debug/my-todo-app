@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이동재 이력서</title>
+<style>
+  :root{
+    --neutral-0:#FFFFFF; --neutral-5:#F9F9FA; --neutral-10:#F1F1F3;
+    --neutral-40:#BDC0C7; --neutral-50:#A4A7B0; --neutral-60:#858893;
+    --neutral-80:#40414B; --neutral-100:#0D0E11;
+    --red-5:#FFF7FC; --red-20:#FFE0ED; --red-70:#FA0030; --red-80:#D80028;
+    --brand-default:var(--red-70);   --brand-strong:var(--red-80);
+    --brand-subtler:var(--red-20);   --brand-subtlest:var(--red-5);
+    --text-primary:var(--neutral-100); --text-secondary:var(--neutral-80);
+    --text-tertiary:var(--neutral-60); --text-quaternary:var(--neutral-50);
+    --bg-subtle:var(--neutral-5);
+    --line-nonClickable:#0035661F;
+    --shadow-elevation1:0px 8px 24px 0px rgba(0,0,0,.08),0px 0px 4px 0px rgba(0,0,0,.12);
+    --radius-pill:999px;
+    --font-family:'Pretendard','Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{font-family:var(--font-family);color:var(--text-primary);-webkit-font-smoothing:antialiased;}
+  body{background:var(--neutral-10); margin:0;}
+  .page-stack{display:flex; flex-direction:column; align-items:center; gap:28px; padding:40px 16px;}
+  .resume-page{width:794px; height:1123px; box-sizing:border-box; background:var(--neutral-0); box-shadow:var(--shadow-elevation1); padding:60px 68px; overflow:hidden; position:relative;}
+  .sec-head{display:flex; align-items:center; gap:10px;}
+  .sec-bar{width:4px; height:18px; border-radius:2px; background:var(--brand-default);}
+  .sec-title{font-size:20px; line-height:28px; font-weight:700; margin:0;}
+  .tag{font-size:13px; line-height:18px; font-weight:600; color:var(--text-secondary); background:var(--bg-subtle); border:1px solid var(--line-nonClickable); border-radius:6px; padding:4px 9px;}
+  .tag-ai{color:var(--brand-strong); background:var(--brand-subtlest); border-color:var(--brand-subtler);}
+  .bullet{display:flex; gap:9px; font-size:14px; line-height:22px; font-weight:500; color:var(--text-secondary);}
+  .bullet>.dot{color:var(--brand-default); font-weight:700; flex:none;}
+  .proj-title{font-size:17px; line-height:25px; font-weight:700; margin:0;}
+  .proj-date{font-size:13px; line-height:20px; font-weight:600; color:var(--text-tertiary); white-space:nowrap;}
+  .hi{color:var(--text-primary); font-weight:700;}
+  .hi-red{color:var(--brand-strong); font-weight:700;}
+  .pfoot{position:absolute; bottom:30px; left:68px; right:68px; display:flex; justify-content:space-between; font-size:11px; line-height:16px; font-weight:600; color:var(--text-quaternary);}
+  @media print{
+    body{background:#fff;}
+    .page-stack{gap:0; padding:0;}
+    .resume-page{box-shadow:none; break-after:page; page-break-after:always;}
+    .resume-page:last-child{break-after:auto; page-break-after:auto;}
+    @page{size:A4; margin:0;}
+  }
+</style>
+</head>
+<body>
+<div class="page-stack">
+  <div class="resume-page">
+    <header style="display:flex; align-items:flex-end; justify-content:space-between; gap:24px;">
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; align-items:baseline; gap:14px;">
+          <span style="font-size:40px; line-height:48px; font-weight:700; color:var(--text-primary); letter-spacing:-0.02em;">이동재</span>
+          <span style="font-size:18px; line-height:26px; font-weight:700; color:var(--brand-default);">마케터</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px; font-size:14px; line-height:22px; font-weight:500; color:var(--text-tertiary);">
+          <span>서울 도봉구</span>
+          <span style="width:3px; height:3px; border-radius:50%; background:var(--neutral-40);"></span>
+          <span>010-2906-2517</span>
+          <span style="width:3px; height:3px; border-radius:50%; background:var(--neutral-40);"></span>
+          <span>movingjae@gmail.com</span>
+        </div>
+      </div>
+      <div style="display:inline-flex; align-items:center; gap:7px; padding:7px 13px; border-radius:var(--radius-pill); background:var(--brand-subtlest); border:1px solid var(--brand-subtler); white-space:nowrap;">
+        <span style="width:6px; height:6px; border-radius:50%; background:var(--brand-default);"></span>
+        <span style="font-size:13px; line-height:18px; font-weight:600; color:var(--brand-strong);">데이터 × 생성형 AI 콘텐츠 마케터</span>
+      </div>
+    </header>
+    <div style="height:1px; background:var(--line-nonClickable); margin:22px 0 26px;"></div>
+    <section style="margin-bottom:26px;">
+      <div class="sec-head" style="margin-bottom:14px;"><span class="sec-bar"></span><h2 class="sec-title">자기소개</h2></div>
+      <p style="font-size:15px; line-height:25px; font-weight:500; color:var(--text-secondary); text-wrap:pretty; margin:0;">
+        데이터로 <span class="hi">퍼널</span>의 이탈 지점을 읽고, 생성형 AI로 콘텐츠 제작 효율을 극대화하는 마케터입니다. 디자이너 협업 없이 <span class="hi">미드저니</span> 등 생성형 AI 툴을 단독 활용해 콘텐츠를 제작하여 클릭률 <span class="hi-red">14배</span>, 전환율 2배를 검증했습니다. 또한 데이터 기반의 채널 확장 전략으로 매출 <span class="hi-red">66% 상승</span>을 이끌었습니다. 기획부터 운영까지 이어지는 실무 프로세스를 자동화해 비즈니스 성과를 도출하는 역량을 키워가고 있습니다.
+      </p>
+    </section>
+    <section style="margin-bottom:26px;">
+      <div class="sec-head" style="margin-bottom:14px;"><span class="sec-bar"></span><h2 class="sec-title">핵심 역량</h2></div>
+      <div style="display:grid; grid-template-columns:118px 1fr; row-gap:11px; column-gap:18px; align-items:start;">
+        <span style="font-size:14px; line-height:24px; font-weight:700; color:var(--text-primary);">콘텐츠 제작</span>
+        <div style="display:flex; flex-wrap:wrap; gap:6px;"><span class="tag">Notion/Figma (상)</span><span class="tag">엑셀/스프레드시트 (중)</span></div>
+        <span style="font-size:14px; line-height:24px; font-weight:700; color:var(--text-primary);">데이터 분석</span>
+        <div style="display:flex; flex-wrap:wrap; gap:6px;"><span class="tag">GA4 (중)</span><span class="tag">GTM (중)</span><span class="tag">TikTok Ads (중)</span></div>
+        <span style="font-size:14px; line-height:24px; font-weight:700; color:var(--brand-strong);">AI 도구</span>
+        <div style="display:flex; flex-wrap:wrap; gap:6px;"><span class="tag tag-ai">미드저니 (상)</span><span class="tag tag-ai">캡컷 (상)</span><span class="tag tag-ai">Claude (상)</span></div>
+        <span style="font-size:14px; line-height:24px; font-weight:700; color:var(--text-primary);">자격증/수상</span>
+        <div style="display:flex; flex-wrap:wrap; gap:6px;"><span class="tag">GAIQ (Google)</span><span class="tag">보훈외교단 활동우수상</span></div>
+      </div>
+    </section>
+    <section>
+      <div class="sec-head" style="margin-bottom:18px;"><span class="sec-bar"></span><h2 class="sec-title">경력 및 프로젝트</h2></div>
+      <div style="display:flex; flex-direction:column; gap:22px;">
+        <div class="proj" style="display:flex; gap:18px;">
+          <div style="display:flex; flex-direction:column; align-items:center; padding-top:5px;">
+            <span style="width:9px; height:9px; border-radius:50%; background:var(--brand-default); flex:none;"></span>
+            <span style="width:2px; flex:1; background:var(--line-nonClickable); margin-top:4px;"></span>
+          </div>
+          <div style="flex:1; min-width:0;">
+            <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:4px;">
+              <h3 class="proj-title">트래블레이블 · 투어 운영 매니저(인턴) — 신규 채널 입점으로 매출 회복</h3>
+              <span class="proj-date">2025.05 ~ 2025.10</span>
+            </div>
+            <ul style="margin:8px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:7px;">
+              <li class="bullet"><span class="dot">·</span><span>경쟁사 채널 분석을 바탕으로 동일 외부 플랫폼에 신규 입점, 자사몰과의 판매 비중을 조율해 정체된 판매 지표를 이전 시즌 수준으로 <span class="hi">100% 회복</span></span></li>
+              <li class="bullet"><span class="dot">·</span><span>반복되는 문의 사항을 반영해 투어 안내 문자를 개선하고, 카카오 알림톡 기반 상품 홍보를 병행해 고객 응대 효율화</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="proj" style="display:flex; gap:18px;">
+          <div style="display:flex; flex-direction:column; align-items:center; padding-top:5px;">
+            <span style="width:9px; height:9px; border-radius:50%; background:var(--brand-default); flex:none;"></span>
+            <span style="width:2px; flex:1; background:var(--line-nonClickable); margin-top:4px;"></span>
+          </div>
+          <div style="flex:1; min-width:0;">
+            <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:4px;">
+              <h3 class="proj-title">내일배움캠프 디지털 마케터 3기 — 데이터 기반 콘텐츠 기획 및 AI 숏폼 제작</h3>
+              <span class="proj-date">2025.12 ~ 2026.05</span>
+            </div>
+            <ul style="margin:8px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:7px;">
+              <li class="bullet"><span class="dot">·</span><span>유저 페르소나를 분석해 타겟이 반응할 USP를 도출하고 인스타그램 콘텐츠 기획</span></li>
+              <li class="bullet"><span class="dot">·</span><span>부산 외국인 방문 트렌드 데이터를 분석하고, <span class="hi">미드저니</span> 등 생성형 AI 툴로 보드게임 컨셉 숏폼 영상 제작</span></li>
+              <li class="bullet"><span class="dot">·</span><span>외계인 컨셉의 틱톡 참여형 영상을 기획하고 데이터 분석을 통해 유저 이탈 구간 개선</span></li>
+              <li class="bullet"><span class="dot">·</span><span>성과: 수강생 100명 중 우수 프로젝트 TOP 6 선정, 주최 측으로부터 실제 홍보 광고 활용 제안 수령</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="pfoot"><span>이동재 · 마케터</span><span>1 / 2</span></div>
+  </div>
+  <div class="resume-page">
+    <section style="margin-bottom:26px;">
+      <div class="sec-head" style="margin-bottom:18px;"><span class="sec-bar"></span><h2 class="sec-title">경력 및 프로젝트</h2></div>
+      <div style="display:flex; flex-direction:column; gap:22px;">
+        <div class="proj" style="display:flex; gap:18px;">
+          <div style="display:flex; flex-direction:column; align-items:center; padding-top:5px;">
+            <span style="width:9px; height:9px; border-radius:50%; background:var(--brand-default); flex:none;"></span>
+            <span style="width:2px; flex:1; background:var(--line-nonClickable); margin-top:4px;"></span>
+          </div>
+          <div style="flex:1; min-width:0;">
+            <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:4px;">
+              <h3 class="proj-title">국가보훈부 공모사업 '보훈외교단' — 콘텐츠 기획 및 오프라인 부스 운영</h3>
+              <span class="proj-date">2023.03 ~ 2024.12</span>
+            </div>
+            <ul style="margin:8px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:7px;">
+              <li class="bullet"><span class="dot">·</span><span>QR코드(MBTI)와 지류 설문을 병행한 온·오프라인 혼합형 타겟 맞춤 부스 기획 및 운영</span></li>
+              <li class="bullet"><span class="dot">·</span><span>호국영웅 서사 리서치 기반 스토리텔링 캡션을 기획해 전시 관람객 몰입도 제고</span></li>
+              <li class="bullet"><span class="dot">·</span><span>성과: 축제 전체 방문객 2,271명 중 약 500명(참여율 22%)의 부스 방문을 이끌어내며 활동우수상 수상</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="proj" style="display:flex; gap:18px;">
+          <div style="display:flex; flex-direction:column; align-items:center; padding-top:5px;">
+            <span style="width:9px; height:9px; border-radius:50%; background:var(--brand-default); flex:none;"></span>
+            <span style="width:2px; flex:1; background:var(--line-nonClickable); margin-top:4px;"></span>
+          </div>
+          <div style="flex:1; min-width:0;">
+            <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:4px;">
+              <h3 class="proj-title">대웅제약 서포터즈 — 방탈출 팝업스토어 운영 및 인식 개선 콘텐츠 제작</h3>
+              <span class="proj-date">2024.11 ~ 2025.02</span>
+            </div>
+            <ul style="margin:8px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:7px;">
+              <li class="bullet"><span class="dot">·</span><span>ESG 방탈출 팝업스토어 현장에서 관람객 동선 안내 및 오프라인 프로모션 운영 지원</span></li>
+              <li class="bullet"><span class="dot">·</span><span>'부정맥' 인지도 제고를 목표로 '우리 주변 HERO' 컨셉의 스토리텔링 카드뉴스 공동 기획</span></li>
+              <li class="bullet"><span class="dot">·</span><span>성과: 방탈출 컨셉에 브랜드 메시지를 녹여 방문객 눈높이에 맞춰 알기 쉽게 전달</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="proj" style="display:flex; gap:18px;">
+          <div style="display:flex; flex-direction:column; align-items:center; padding-top:5px;">
+            <span style="width:9px; height:9px; border-radius:50%; background:var(--brand-default); flex:none;"></span>
+          </div>
+          <div style="flex:1; min-width:0;">
+            <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:4px;">
+              <h3 class="proj-title">소마미술관 근무 — 전시 해설 및 오프라인 프로그램 운영</h3>
+              <span class="proj-date">2024.04 ~ 2025.02</span>
+            </div>
+            <ul style="margin:8px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:7px;">
+              <li class="bullet"><span class="dot">·</span><span>미술관 방문객 대상으로 기획 의도와 작품의 의미를 알기 쉽게 설명하는 도슨트 역할 수행</span></li>
+              <li class="bullet"><span class="dot">·</span><span>전시 연계 프로그램 진행을 지원하고 관람객 동선 안내 및 현장 응대 진행</span></li>
+              <li class="bullet"><span class="dot">·</span><span>성과: 스토리텔링 기반 설명으로 관람객의 작품 이해와 몰입을 도와 긍정적인 전시 경험 제공</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="sec-head" style="margin-bottom:14px;"><span class="sec-bar"></span><h2 class="sec-title">교육</h2></div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div style="display:flex; align-items:baseline; gap:10px;">
+          <span style="font-size:15px; line-height:23px; font-weight:700; color:var(--text-primary);">연세대학교 미래캠퍼스 국제관계학·경제학 전공 (GPA 3.85/4.5)</span>
+          <span style="font-size:14px; line-height:22px; font-weight:500; color:var(--text-tertiary);">졸업 · 2018.03~2025.02</span>
+        </div>
+        <div style="display:flex; align-items:baseline; gap:10px;">
+          <span style="font-size:15px; line-height:23px; font-weight:700; color:var(--text-primary);">내일배움캠프 디지털 마케터 3기 과정</span>
+          <span style="font-size:14px; line-height:22px; font-weight:500; color:var(--text-tertiary);">수료 · 2025.12~2026.05</span>
+        </div>
+      </div>
+    </section>
+    <div class="pfoot"><span>이동재 · 마케터</span><span>2 / 2</span></div>
+  </div>
+</div>
+</body>
+</html>
