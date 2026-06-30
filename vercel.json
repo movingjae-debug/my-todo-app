@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd my-todo-app && npm install && npm run build",
+  "outputDirectory": "my-todo-app/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/" }]
+}
